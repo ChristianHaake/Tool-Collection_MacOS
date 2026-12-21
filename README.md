@@ -20,6 +20,30 @@ Die Empfehlungen werden aus praktischer Nutzung kuratiert. Sie erheben keinen An
 
 ## Büro & Produktivität
 
+### [Amphetamine](https://apps.apple.com/de/app/amphetamine/id937984704)
+
+Verhindert, dass der Mac in den Ruhezustand wechselt, und lässt sich über Menüleiste und Auslöser steuern.
+
+### [Blip](https://blip.net/)
+
+Dateiübertragung zwischen Geräten und Kontakten.
+
+### [OpenDisplay](https://opendisplay.app/)
+
+Nutzt Mobilgeräte oder einen weiteren Computer als erweiterten Bildschirm für Mac oder Linux.
+
+### [Decent Paste](https://github.com/decentpaste/decentpaste)
+
+Universelle Zwischenablage zum Übertragen von Inhalten zwischen Geräten.
+
+### [Macro Deck](https://macro-deck.app/de)
+
+Verwandelt Smartphone, Tablet oder Browser in ein Bedienfeld für den PC.
+
+### [OpenBar](https://github.com/wrr-studio/OpenBar)
+
+Dynamic-Island-Oberfläche für KI-Agenten in der Mac-Notch mit zusätzlichen Menüleistenwerkzeugen.
+
 ### [NeoHtop](https://abdenasser.github.io/neohtop/)
 
 - **Zweck:** Blazing-fast system monitoring for your desktop (built with Rust, Tauri & Svelte).
@@ -69,6 +93,10 @@ _Noch keine Empfehlungen._
 
 ## Medien & Kreation
 
+### [OpenScreen](https://github.com/getopenscreen/openscreen)
+
+GPU-beschleunigte Bildschirmaufnahme für macOS, Linux und Windows mit Werkzeugen zum Erstellen von Demos.
+
 ### [OpenScreen](https://github.com/siddharthvaddem/openscreen)
 
 Open-Source-Bildschirmaufnahme mit Nachbearbeitung, gedacht als freie Alternative zu Screen Studio.
@@ -98,6 +126,10 @@ _Noch keine Empfehlungen._
 _Noch keine Empfehlungen._
 
 ## System & Desktop
+
+### [STIKI](https://github.com/frypan05/Stiki-Releases)
+
+Notizwerkzeug, das Notizen am Bildschirmrand verfügbar hält.
 
 ### [Sill](https://getsill.app)
 
